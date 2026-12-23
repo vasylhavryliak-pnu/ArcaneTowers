@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d7478fff92c66042a91fa8e5a2807f0, type: 3}
+  m_Name: Card_Archer
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardId: archer
+  displayName: Archer
+  cardType: 0
+  cost: 3
+  artwork: {fileID: 3065309037705117293, guid: 6db0dd54a40f963438040caa62dd07b5, type: 3}
+  prefab: {fileID: 8742662971329992642, guid: 390ff3e7806ade9449d666e5029d9b3f, type: 3}

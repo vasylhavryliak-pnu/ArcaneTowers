@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d7478fff92c66042a91fa8e5a2807f0, type: 3}
+  m_Name: Card_Heal
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardId: heal
+  displayName: Heal
+  cardType: 1
+  cost: 3
+  artwork: {fileID: -4535533745842563456, guid: 075a4482a284fb64e90ba44d6e4fb290, type: 3}
+  prefab: {fileID: 5655737324910347802, guid: c305b9b81b75f3f46bc24a4ee18838e2, type: 3}
